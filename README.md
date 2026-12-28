@@ -1,4 +1,6 @@
-# Innodata Task Factory (Track 1, zod)
+# Zod Task Factory
+
+Built by Karthik B, Dheeraj Kumar and Karthik Vallala for a hackathon in December 2026. The original version, with every result and test log, is saved under the [`hackathon-submission`](https://github.com/Karthik99880/zod-task-factory/tree/hackathon-submission) tag.
 
 Generates Harbor 0.25.x feature-development tasks from `colinhacks/zod` at `b500a2ee95134f81d74da7911d7378dd2853d042` (v4.6.7).
 
@@ -74,4 +76,4 @@ Rejected by the pipeline:
 
 Both need code in zod's core parse path, which every bundle includes. Their bundles stayed over zod's gzip budgets (`packages/treeshake/bundle-size.test.ts`) after repairs: max-issues by 79 to 127 bytes, redact by 2 to 3 bytes. Those budgets cannot change, because the verifier restores all tests. `scripts/shrink_redact.py` is the measured repair attempt for redact.
 
-See `TASK_FORMAT.md` for the task folder contract and `PLAN.md` for the schedule.
+See `TASK_FORMAT.md` for the task folder contract and `PLAN.md` for the design.
